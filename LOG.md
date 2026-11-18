@@ -231,10 +231,74 @@ Daily Goals/Tasks:
 - Update LOG.md and push 
 
 Completed:
+- I was able to read Git Pro Book's chapters 1 and 2.
 
 Pending:
 
 Journal Entry:
 - I admit that this is difficult this is difficult to maintain, but I will endure to my best ability. I missed my journal log this week, I have no excuse for doing so. 
+
+## End of Day
+
+
+
+## Start of Day
+
+Name: David
+
+Date: 11/15/2026
+
+Daily Goals/Tasks:
+- Continue with yesterday's tasks.
+
+Completed:
+- Continued reading Git Pro Book's chapter 3.
+
+Pending:
+
+Journal Entry:
+
+## End of Day
+
+
+
+## Start of Day
+
+Name: David
+
+Date: 11/16/2026
+
+Daily Goals/Tasks: 
+Continue the tasks from Saturday and last week.
+
+Completed:
+- I finished reading most of chapter 3 from Git Pro Book.
+
+Pending:
+
+Journal Entry:
+
+## End of Day
+
+
+
+## Start of Day
+
+Name: David
+
+Date: 11/17/2026
+
+Daily Goals/Tasks:
+- Review and solidify Git Pro Book's chapters 1, 2, and 3 with Thoth. Explain it all to someone using Feynman technique.
+- Review and solidify understanding of Chapter 1 from “All About Circuits” with Thoth:
+Structure of the atom , “charge”, “net-charge”, and “charge carriers”, unit-of-energy (C, coulomb),  conductors and insulators , voltage, current, and then explain it all to someone using Feynman technique.
+- Finish mywc.c and solving all problems from "The C Programming Language" chapter 1.
+- Review with Thoth.
+
+Completed:
+
+Pending:
+
+Journal Entry:
 
 ## End of Day
