@@ -14,4 +14,5 @@ int main(void)
 }
 
 // Experimenting with not including the semi-colon character after "return 0" statement
-// Withholding specific characters like ";" or "0" will produce an error message indicating a missing character
+// Withholding specific characters like ";", "0", or "}" will produce error messages indicating a missing character
+// Withholding the "stdio.h" file header shows warnings that declare the missing header file

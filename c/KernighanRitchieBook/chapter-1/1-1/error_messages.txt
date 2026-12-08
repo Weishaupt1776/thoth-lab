@@ -1,0 +1,29 @@
+1-1.c: In function ‘main’:
+1-1.c:13:17: error: expected ‘;’ before ‘}’ token
+   13 |         return 0
+      |                 ^
+      |                 ;
+   14 | }
+      | ~                
+1-1.c: In function ‘main’:
+1-1.c:13:9: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+   13 |         return ;
+      |         ^~~~~~
+1-1.c:10:5: note: declared here
+   10 | int main(void)
+      |     ^~~~
+1-1.c: In function ‘main’:
+1-1.c:13:9: error: expected declaration or statement at end of input
+   13 |         return 0;
+      |         ^~~~~~
+1-1.c: In function ‘main’:
+1-1.c:10:9: error: implicit declaration of function ‘printf’ [-Wimplicit-function-declaration]
+   10 |         printf("Hello, world!\n"); // Prints "Hello, world" to stdout
+      |         ^~~~~~
+1-1.c:1:1: note: include ‘<stdio.h>’ or provide a declaration of ‘printf’
+  +++ |+#include <stdio.h>
+    1 | /*
+1-1.c:10:9: warning: incompatible implicit declaration of built-in function ‘printf’ [-Wbuiltin-declaration-mismatch]
+   10 |         printf("Hello, world!\n"); // Prints "Hello, world" to stdout
+      |         ^~~~~~
+1-1.c:10:9: note: include ‘<stdio.h>’ or provide a declaration of ‘printf’
