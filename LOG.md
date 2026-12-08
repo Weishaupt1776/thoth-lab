@@ -302,3 +302,27 @@ Pending:
 Journal Entry:
 
 ## End of Day
+
+
+
+## Start of Day
+
+Name: David 
+
+Date: 12/08/2026
+
+Daily Goals/Tasks:
+- Review Git Notes shared with me from Thoth
+- Kernighan and Ritchie programming practice (Chapter 1)
+- Programming practice (mywc.c)
+- Review course material and schedule
+- Make your own schedule
+- Magical diary
+
+Completed:
+
+Pending:
+
+Journal Entry:
+
+## End of Day
