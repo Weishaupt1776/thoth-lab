@@ -1,0 +1,4 @@
+1-2.c: In function ‘main’:
+1-2.c:12:33: error: ‘\x’ used with no following hex digits
+   12 |         printf("Hello, world!\x");
+      |                                 ^

@@ -320,6 +320,30 @@ Daily Goals/Tasks:
 - Magical diary
 
 Completed:
+- I made my own schedule
+
+Pending:
+
+Journal Entry:
+- I really need to take this all more seriously. I have every intention to be good and consistent with my studies, but I get sidetracked constantly.
+
+## End of Day
+
+
+
+## Start of Day
+
+Name: David
+
+Date: 12/13/2026
+
+Daily Goals/Tasks:
+- C Programming (Kernighan and Ritchie - Chapter 1, begin Chapter 2)
+- C Programming (mywc.c)
+- x86-64 Assembly (Begin study)
+- Read (All About Electronics - Chapter 2)
+
+Completed:
 
 Pending:
 
