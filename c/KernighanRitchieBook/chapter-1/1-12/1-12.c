@@ -13,20 +13,31 @@
 int main(void)
 {
 	int c;
-	int state = OUT;
+	int state; // we are either inside a word, or outside a word
 
+	state = OUT; // starting outside of a word
 	while ((c = getchar()) != EOF)
 	{
-		if (state == IN && c == ' ' || c == '\t' || c == '\n')
-		{
-			state = OUT;
-			putchar('\n');
-		}
-		else if (state == OUT && c != ' ' || c != '\t' || c != '\n')
+		if (state == OUT && (c != ' ' && c != '\t' && c != '\n'))
 		{
 			state = IN;
 			putchar(c);
 		}
+		else if (state == IN && (c != ' ' && c != '\t' && c != '\n'))
+		{
+			putchar(c);
+		}
+
+		else if (state == IN && (c == ' ' || c == '\t' || c == '\n'))
+		{
+			state = OUT;
+			putchar('\n');
+		}
+		else
+		{
+			; // do nothing
+		}
+		
 	}
 
 	return 0;
