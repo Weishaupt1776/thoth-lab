@@ -47,7 +47,7 @@ int main(void)
 			}
 
 			// Actually print the vertical-histogram
-			for (int i = 0, j = 0, k = ((nw * wlen) + nw); i < k; i++)
+			for (int i = 0, j = 0, k = ((nw * wlen) + wlen); i < k; i++)
 			{
 				if (j == nw)
 				{
