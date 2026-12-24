@@ -35,7 +35,7 @@ int main(void)
 		if (state == IN && c == '\n')
 		{
 			state = OUT; // We are now outside a word
-			histogram[nw++] = nc; // Assign histogram[nw] to value in 'nc', then increment 'nw'
+			histogram[nw++] = nc; // Increment 'nw,' then assign the previous histogram index to value of 'nc'
 
 			// Get the longest word in 'histogram'
 			for (int i = 0; i < nw; i++)
@@ -55,12 +55,12 @@ int main(void)
 					wlen--; // Decrement 'wlen'
 					putchar('\n'); // Print a newline character
 				}
-				else if (histogram[j] >= wlen)
+				else if (histogram[j] >= wlen && wlen != 0)
 				{
 					j++; // Increment 'j'
 					putchar('*'); // Print asterik
 				}
-				else if (histogram[j] < wlen)
+				else if (histogram[j] < wlen && wlen != 0)
 				{
 					j++; // Increment 'j'
 					putchar(' '); // Print whitespace
@@ -69,25 +69,14 @@ int main(void)
 			nc = nw = wlen = 0; // Reset nc, nw, wlen
 		}
 
-		if (state == OUT && (c != ' ' && c != '\t'))
+		if (state == OUT && (c != ' ' && c != '\t' && c != '\n'))
 		{
 			state = IN; // We are now inside a word
 			nc++; // Increment 'nc'
 		}
-		else if (state == IN && (c != ' ' && c != '\t'))
+		else if (state == IN && (c != ' ' && c != '\t' && c != '\n'))
 		{
 			nc++; // Increment 'nc'
-		}
-		else if (state == IN && (c == ' ' || c == '\t'))
-		{
-			state = OUT; // We are now outside a word
-			histogram[nw] = nc; // Set the index of histogram[nw] to the value of 'nc'
-			nw++; // Increment 'nw'
-			nc = 0; // Reset 'nc' to 0
-		}
-		else
-		{
-			; // Do nothing
 		}
 	}
 }
