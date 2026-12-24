@@ -28,11 +28,32 @@ int main(void)
 	// Initialize 'nc', 'nw' and 'wlen' variables to 0
 	state = OUT;
 	nc = nw = wlen = 0;
-	while (((c = getchar()) != EOF) && nw < 80) // While 'c' is not equal to EOF and 'nw' is less than 80
+	while (((c = getchar()) != EOF) && nw < 80) // While 'c' is not equal to EOF and 'nw' is less than 80 // INVESTIGATE WHILE STATEMENT LATER
 	{
 
+		// Start gathering input via stdin
+		if (state == OUT && c != ' ' && c != '\t' && c != '\n')
+		{
+			state = IN; // We are now inside a word
+			nc++; // Increment 'nc'
+		}
+		else if (state == IN && c != ' ' && c != '\t' && c != '\n')
+		{
+			nc++; // Increment 'nc'
+		}
+		else if (state == IN && (c == ' ' || c == '\t'))
+		{
+			state = OUT; // We are now outside a word
+			histogram[nw++] = nc; // Increment 'nw,' then assign the previous histogram index to value of 'nc'
+			nc = 0; // Reset 'nc'
+		}
+		else if (state == OUT && (c == ' ' || c == '\t'))
+		{
+			; // Do nothing
+		}
+
 		// Print vertical-histogram
-		if (state == IN && c == '\n')
+		else if (c == '\n')
 		{
 			state = OUT; // We are now outside a word
 			histogram[nw++] = nc; // Increment 'nw,' then assign the previous histogram index to value of 'nc'
@@ -67,16 +88,6 @@ int main(void)
 				}
 			}
 			nc = nw = wlen = 0; // Reset nc, nw, wlen
-		}
-
-		if (state == OUT && (c != ' ' && c != '\t' && c != '\n'))
-		{
-			state = IN; // We are now inside a word
-			nc++; // Increment 'nc'
-		}
-		else if (state == IN && (c != ' ' && c != '\t' && c != '\n'))
-		{
-			nc++; // Increment 'nc'
 		}
 	}
 }
