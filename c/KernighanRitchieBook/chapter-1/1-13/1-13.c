@@ -13,10 +13,10 @@
 
 int main(void)
 {
-	int c; // Holds the current character of input from stdin
-	int state; // Holds state of either inside or outside a word
-	int nc, nw, wlen; // Holds number of characters, number of words, and word length of longest word
-	int histogram[MAXIMUM_WORDS]; // Holds word len for each word gathered from input
+	int c; // Holds the current character from input stream
+	int state; // Holds state of inside or outside a word
+	int nc, nw, wlen; // Holds number of characters, number of words, and word length of the longest word from the input stream
+	int histogram[MAXIMUM_WORDS]; // Holds word length for each word gathered from input stream
 
 	// Initialize all array indices to 0
 	for (int i = 0; i < MAXIMUM_WORDS; i++)
@@ -53,7 +53,7 @@ int main(void)
 		}
 
 		// Print vertical-histogram
-		else if (c == '\n')
+		else if (state == IN && c == '\n')
 		{
 			state = OUT; // We are now outside a word
 			histogram[nw++] = nc; // Increment 'nw,' then assign the previous histogram index to value of 'nc'
@@ -88,6 +88,44 @@ int main(void)
 				}
 			}
 			nc = nw = wlen = 0; // Reset nc, nw, wlen
+		}
+		else if (state == OUT && c == '\n' && nw > 0)
+		{
+
+			// Get the longest word in 'histogram'
+			for (int i = 0; i < nw; i++)
+			{
+				if (wlen < histogram[i])
+				{
+					wlen = histogram[i];
+				}
+			}
+
+			// Actually print the vertical-histogram
+			for (int i = 0, j = 0, k = ((nw * wlen) + wlen); i < k; i++)
+			{
+				if (j == nw)
+				{
+					j = 0; // Reset 'j' to 0
+					wlen--; // Decrement 'wlen'
+					putchar('\n'); // Print a newline character
+				}
+				else if (histogram[j] >= wlen && wlen != 0)
+				{
+					j++; // Increment 'j'
+					putchar('*'); // Print asterik
+				}
+				else if (histogram[j] < wlen && wlen != 0)
+				{
+					j++; // Increment 'j'
+					putchar(' '); // Print whitespace
+				}
+			}
+			nc = nw = wlen = 0; // Reset nc, nw, wlen
+		}
+		else
+		{
+			; // Do nothing
 		}
 	}
 }
